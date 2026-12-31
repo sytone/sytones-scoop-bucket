@@ -32,6 +32,7 @@ scoop install sytone/<app-name>
 | [psnet](https://github.com/psmux/psnet) | Real-time TUI network monitor for Windows |
 | [pstop](https://github.com/psmux/pstop) | htop for Windows — beautiful, fast TUI system monitor |
 | [rememberthemilk](https://www.rememberthemilk.com) | The smart to-do app for busy people |
+| [rustwtm](https://github.com/RustWTM/RustWTM) | Windows task manager and resource governor; the portable package does not install the Windows service |
 | [vs2022-enterprise](https://www.visualstudio.com/) | Visual Studio 2022 Enterprise |
 | [wox-prerelease](http://www.wox.one) | A full-featured launcher for accessing programs and web contents |
 
@@ -40,6 +41,6 @@ scoop install sytone/<app-name>
 This bucket follows the [ScoopInstaller/BucketTemplate](https://github.com/ScoopInstaller/BucketTemplate) structure:
 
 - **Manifests** are stored in the `bucket/` directory
-- **Excavator** (GitHub Actions) automatically checks for and applies version updates every 4 hours
+- **Excavator** (GitHub Actions) automatically checks for and applies version updates once a week
 - **CI tests** validate all manifests on every push and pull request
 - **bin/** contains helper scripts for local development (`checkver`, `checkhashes`, etc.)
